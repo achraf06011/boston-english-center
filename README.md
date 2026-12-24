@@ -2,6 +2,11 @@
 
 A polished, responsive A2 English lesson built from the supplied seven-slide presentation.
 
+## Live demo and source
+
+- Live demo: [Boston English Center](https://boston-english-center-beryl.vercel.app/)
+- GitHub repository: [achraf06011/boston-english-center](https://github.com/achraf06011/boston-english-center)
+
 ## Features
 
 - Seven complete lesson slides
